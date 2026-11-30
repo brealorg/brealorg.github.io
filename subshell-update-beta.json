@@ -1,18 +1,19 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "versionCode": 268,
-  "versionName": "1.0.9",
-  "publishedAt": "2026-11-29T08:14:21Z",
-  "releaseUrl": "https://github.com/brealorg/subshell/releases/tag/v1.0.9",
-  "apkSha256": "48f8b3196b80566c319a3e4ec7d0d945967676235528f8f99552c0fadd5a0144",
-  "headline": "Subshell 1.0.9: Norwegian and Spanish, a simpler Appearance page, and fixes for posting",
+  "versionCode": 269,
+  "versionName": "1.0.10",
+  "publishedAt": "2026-11-30T10:07:13Z",
+  "releaseUrl": "https://github.com/brealorg/subshell/releases/tag/v1.0.10",
+  "apkSha256": "3af89382cd04f0d53bd34fd240c34f2d9fea9972ada4e9948c16e824e609df46",
+  "headline": "Subshell 1.0.10: a tidier Settings, better tablets, and sensitive pictures that stay covered",
   "highlights": [
-    "Languages: Subshell now speaks Norwegian and Latin American Spanish. The Spanish is a first draft no native speaker has read yet: please report mistakes in GitHub issue #299.",
-    "Appearance: theme, colours, style and contrast are on the Appearance page itself. Motion now follows Android's Remove animations instead of a switch of its own.",
-    "Posting: Post no longer hangs on Checking…, a community's required words need only one of them, and a draft that could not be saved says so.",
-    "Signed out, Reply and Add a comment now ask you to sign in instead of doing nothing.",
-    "Bug fixes: lots of them, all over the app, including a crash when sharing some RedGIFs clips.",
+    "Settings: every row is on the page you would look for it, with new Notifications and Privacy & security areas, and Content filters that look like the rest of Settings.",
+    "Sensitive media: NSFW and spoiler pictures stay covered in the Compact, List and Grid layouts on every Android version, crossposts included.",
+    "Tablets and foldables: Settings follows your one- or two-pane choice and keeps its page when you fold or rotate, and the two panes avoid the hinge.",
+    "Widgets: the Posts widget leaves out what Home leaves out, a widget for a muted community still shows its posts, and the Home header opens Home.",
+    "Languages: short times like \"5m\", labels like PINNED and the You header now follow the app's language.",
+    "Bug fixes: lots of them, all over the app.",
     "If something does not work for you, tell us on r/subshell or GitHub."
   ]
 }
