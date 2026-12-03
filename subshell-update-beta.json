@@ -1,19 +1,20 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "versionCode": 269,
-  "versionName": "1.0.10",
-  "publishedAt": "2026-11-30T10:07:13Z",
-  "releaseUrl": "https://github.com/brealorg/subshell/releases/tag/v1.0.10",
-  "apkSha256": "3af89382cd04f0d53bd34fd240c34f2d9fea9972ada4e9948c16e824e609df46",
-  "headline": "Subshell 1.0.10: a tidier Settings, better tablets, and sensitive pictures that stay covered",
+  "versionCode": 270,
+  "versionName": "1.0.11",
+  "publishedAt": "2026-12-03T10:08:12Z",
+  "releaseUrl": "https://github.com/brealorg/subshell/releases/tag/v1.0.11",
+  "apkSha256": "c995fe2488a3e0caae2b453ba82fcb7978679a840b33713644fc722050496d90",
+  "headline": "Subshell 1.0.11: posts that mention you, feeds that keep their place, and many fixes",
   "highlights": [
-    "Settings: every row is on the page you would look for it, with new Notifications and Privacy & security areas, and Content filters that look like the rest of Settings.",
-    "Sensitive media: NSFW and spoiler pictures stay covered in the Compact, List and Grid layouts on every Android version, crossposts included.",
-    "Tablets and foldables: Settings follows your one- or two-pane choice and keeps its page when you fold or rotate, and the two panes avoid the hinge.",
-    "Widgets: the Posts widget leaves out what Home leaves out, a widget for a muted community still shows its posts, and the Home header opens Home.",
-    "Languages: short times like \"5m\", labels like PINNED and the You header now follow the app's language.",
-    "Bug fixes: lots of them, all over the app.",
+    "Mentions in posts: when someone names you as u/yourname in a post, it shows in Activity and you get a notification. Turn it off under Notifications › Notification types.",
+    "Feeds keep their place: going from All to Home and back, or picking a feed from the side menu, no longer jumps to the top. Only a tap on the Home tab does.",
+    "Back from All or Popular follows your gesture, like Back everywhere else.",
+    "Direct Chat reconnects by itself after a dropped connection, and a reaction is never sent twice.",
+    "Manage post: Reddit's refusals, unread flair lists and lost answers are explained properly, and flair can be removed in every community.",
+    "Spanish: wording corrected by a native speaker (Publicación, Reportar, vídeo, etiqueta).",
+    "Bug fixes: Reddit data export, spoilers in text, videos and headset buttons, polls, saved items, diagnostics and much more.",
     "If something does not work for you, tell us on r/subshell or GitHub."
   ]
 }
