@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "versionCode": 270,
-  "versionName": "1.0.11",
-  "publishedAt": "2026-12-03T10:08:12Z",
-  "releaseUrl": "https://github.com/brealorg/subshell/releases/tag/v1.0.11",
-  "apkSha256": "c995fe2488a3e0caae2b453ba82fcb7978679a840b33713644fc722050496d90",
-  "headline": "Subshell 1.0.11: posts that mention you, feeds that keep their place, and many fixes",
+  "versionCode": 271,
+  "versionName": "1.0.12",
+  "publishedAt": "2026-12-07T20:45:10Z",
+  "releaseUrl": "https://github.com/brealorg/subshell/releases/tag/v1.0.12",
+  "apkSha256": "8375845aecaa6645bd210e246f9be45a2be94779384af16f52b48fca1cfb1270",
+  "headline": "Subshell 1.0.12: an account filter for All and Popular, a security round, and safer swipes",
   "highlights": [
-    "Mentions in posts: when someone names you as u/yourname in a post, it shows in Activity and you get a notification. Turn it off under Notifications › Notification types.",
-    "Feeds keep their place: going from All to Home and back, or picking a feed from the side menu, no longer jumps to the top. Only a tap on the Home tab does.",
-    "Back from All or Popular follows your gesture, like Back everywhere else.",
-    "Direct Chat reconnects by itself after a dropped connection, and a reaction is never sent twice.",
-    "Manage post: Reddit's refusals, unread flair lists and lost answers are explained properly, and flair can be removed in every community.",
-    "Spanish: wording corrected by a native speaker (Publicación, Reportar, vídeo, etiqueta).",
-    "Bug fixes: Reddit data export, spoilers in text, videos and headset buttons, polls, saved items, diagnostics and much more.",
+    "Account filter: hides posts in All and Popular from new or low-karma accounts, and can fold their comments outside your communities. Off by default; see Settings › Content filters.",
+    "Safer swipes: only the distance you swipe runs a vote, so a quick flick meant as a scroll no longer votes.",
+    "A security round: widgets, notifications, shortcuts, sign-in and updates act only on what Subshell asked for, cached data is bound to its account, and signing out cleans up.",
+    "Updates are checked before they install: the same app, a newer version and the same signer.",
+    "Diagnostics has its own page in Settings, after Backup & restore, and its reports leave out the noise.",
+    "A link post's preview of a Reddit upload shows the picture again instead of \"Image removed\".",
+    "Bug fixes: a video Android interrupts resumes by itself, a stale sign-in page brings you back to Subshell, only web and mail links leave the app, and more.",
     "If something does not work for you, tell us on r/subshell or GitHub."
   ]
 }
