@@ -1,17 +1,19 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "versionCode": 274,
-  "versionName": "1.0.15",
-  "publishedAt": "2026-12-18T17:23:02Z",
-  "releaseUrl": "https://github.com/brealorg/subshell/releases/tag/v1.0.15",
-  "apkSha256": "5540d82c67c2c70ff65d40a9ea12249b043ecee9f710f88d3407a15aed8ec5b9",
-  "headline": "Subshell 1.0.15: widgets with pictures and your theme, swipe in the Inbox, and better tools for moderators",
+  "versionCode": 275,
+  "versionName": "1.0.16",
+  "publishedAt": "2026-12-20T00:10:01Z",
+  "releaseUrl": "https://github.com/brealorg/subshell/releases/tag/v1.0.16",
+  "apkSha256": "010203ce6abc5712237f6e6e751bbd62cc28e5afb8ca6a6ebfa6b5c699503bd2",
+  "headline": "Subshell 1.0.16: a clearer picture viewer, all pictures of a gallery at once, your usage in bars, and a little Christmas snow",
   "highlights": [
-    "The Inbox and Posts widgets wear your theme colours, a Posts row shows its picture, and each widget has its own setup for pictures and background (Android 12+).",
-    "Inbox rows swipe like posts: left marks read, right dismisses or archives (Settings › Swipe actions › Inbox). The mod queue and Modmail can be marked read at once.",
-    "Removal reasons fill in their placeholders, such as {{author}} and the post's title, and saved responses now work in Modmail replies and ban messages too.",
-    "Diagnostics say what failed, where and in which version. An optional detailed log (off by default) stays sealed on the phone and is shared only if you choose.",
-    "Fixes: the Mod badges showed 0 until the Mod tab was opened; they now count the queue and Modmail from the start."
+    "The picture viewer has the title on top and Share and Download below. A gallery can show all its pictures in a grid, and you choose how long the buttons stay.",
+    "Your reading is now Usage, its own area in Settings with a bar for each day or month. It is off until you turn it on, and you choose how long counts are kept.",
+    "Topics are suggested from the communities you muted, such as anime or gacha games. Nothing is hidden until you add them (Content filters › Topics).",
+    "All asks Reddit to leave out the communities you muted, so it stays full of posts however many you mute.",
+    "A video uploaded in a comment shows its first frame and length, and a tap plays it.",
+    "Merry Christmas! The subshell mark wears a Santa hat and it snows when you refresh, until 27 December.",
+    "Fixes: an open thread shows Reddit's own comment count, and deleting a comment you opened from your profile no longer shows an error."
   ]
 }
